@@ -1,6 +1,4 @@
-# Installation
-
-**## How to Install NotReady:**
+# Downloading
 
 1. Download the 64-bit or 32-Bit Version
 
@@ -8,9 +6,13 @@
 
 3. Remove the "(xx-Bit)" from the file name
 
+# Installing
+
 4. Move the Extracted and Renamed folder to `C:\Users\YourUsername\AppData\Local\`
 
 **_AppData is a Hidden system folder!_**
+
+# Setting Up!
 
 5. Pin `NotReady.exe` to Taskbar or start menu!
 
